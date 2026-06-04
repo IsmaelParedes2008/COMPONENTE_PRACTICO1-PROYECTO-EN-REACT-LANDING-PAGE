@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e8f0fe, #c7d2fe);
+}
+
+.navbar {
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #000000, #1a0533, #1237b0);
+  color: rgb(255, 255, 255);
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.products {
+  padding: 40px;
+  text-align: center;
+  color: #99ff00;
+}
+
+.products h2 {
+  margin-bottom: 30px;
+  color: #00014a;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  color: #000000;
+}
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #555555;
+}
+
+.card span {
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 40px;
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-input {
+  width: 300px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+  background-color: white;
+  color: #000000;
+}
+
+.search-input:focus {
+  border-color: #27d4ef;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.search-input::placeholder {
+  color: #888888;
+}
+
+.precio-tachado {
+  text-decoration: line-through;
+  color: #5b5454;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.precio-oferta {
+  font-weight: bold;
+  color: #4870f4;
+  font-size: 18px;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contacto-btn {
+  padding: 10px 25px;
+  background-color: #080ba7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contacto-btn:hover {
+  background-color: #0ea5e9;
+}
+
+.contacto-exito {
+  font-size: 18px;
+  color: #16a34a;
+  font-weight: bold;
+}
